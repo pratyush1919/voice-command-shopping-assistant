@@ -1,0 +1,6 @@
+{
+  "name": "Voice Command Shopping Assistant",
+  "description": "Voice-based shopping list manager with multilingual NLP parsing, smart substitutes, category management, price filtering, and spoken TTS feedback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
